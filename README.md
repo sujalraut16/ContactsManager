@@ -153,8 +153,7 @@ is disabled.
 ## Partial or incomplete features
 
 - Full automated UI/navigation coverage is not present.
-- Release APK build is blocked by Windows Application Control in the current
-  environment (`gen_snapshot.exe` and `font-subset.exe` are blocked).
+- Release APK build succeeds with Smart App Control disabled.
 - None currently identified.
 
 ## Known issues
