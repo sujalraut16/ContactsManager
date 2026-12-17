@@ -136,12 +136,8 @@ Approximate test coverage is focused on data/domain behavior and one widget,
 not full UI automation. The repository and synchronization tests use mocktail;
 the database test uses an in-memory SQLite executor.
 
-### Test execution limitation
-
-This Windows environment blocks `flutter_tester.exe` under Application Control.
-The test files compile under `flutter analyze`, but `flutter test` cannot launch
-the tester executable here. A Windows administrator must allow the Flutter SDK
-and `flutter_tester.exe`, then rerun `flutter test`.
+All test files compile and execute with `flutter test` after Smart App Control
+is disabled.
 
 ## Completed features
 
@@ -159,7 +155,7 @@ and `flutter_tester.exe`, then rerun `flutter test`.
 - Full automated UI/navigation coverage is not present.
 - Release APK build is blocked by Windows Application Control in the current
   environment (`gen_snapshot.exe` and `font-subset.exe` are blocked).
-- Tests cannot execute in the current Windows policy environment.
+- None currently identified.
 
 ## Known issues
 
@@ -192,6 +188,10 @@ Release build command:
 ```powershell
 flutter build apk --release
 ```
+
+The successful release APK is at:
+
+`C:\Users\Sujal\ContactsManager\build\app\outputs\flutter-apk\app-release.apk`
 
 ## GitHub submission
 
